@@ -1,0 +1,449 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: rgb(244,247,250);
+    margin: auto;
+    width: 100%;
+    padding: 20px;
+}
+
+@media (min-width: 768px) {
+    body {
+        width: 70%;
+        padding: 80px;
+    }
+}
+
+.container Img {
+    width: 15%;
+}
+
+.Container2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+    .Container2 {
+        flex-direction: row;
+    }
+}
+
+.inner-body {
+    margin-top: 30px;
+}
+
+@media (min-width: 768px) {
+    .inner-body {
+        margin-top: 100px;
+    }
+}
+
+.inner-body h3 {
+    font-size: 32px;
+    color:rgb(10, 46, 101);
+    font-family:poppins;
+    margin-bottom: 10px;
+}
+
+@media (min-width: 768px) {
+    .inner-body h3 {
+        font-size: 60px;
+    }
+}
+
+.inner-body h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: rgba(10, 46, 101, 0.3);
+}
+
+@media (min-width: 768px) {
+    .inner-body h5 {
+        font-size: 30px;
+    }
+}
+
+.inner-body span {
+    font-size: 14px;
+    color: black;
+}
+
+@media (min-width: 768px) {
+    .inner-body span {
+        font-size: 16px;
+    }
+}
+
+.inner-body a {
+    text-decoration: none;
+    color: rgb(0, 102, 245);
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .inner-body a {
+        font-size: 16px;
+    }
+}
+
+.details {
+    background: white;
+    height: auto;
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 30px;
+    padding: 25px;
+}
+
+@media (min-width: 768px) {
+    .details {
+        height: 500px;
+        width: 600px;
+        margin-top: 100px;
+        padding: 50px;
+    }
+}
+
+.detail {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: space-around;
+}
+
+@media (min-width: 768px) {
+    .detail {
+        flex-direction: row;
+        gap: 30px;
+    }
+}
+
+.card1 button{
+    padding: 12px 20px;
+    font-weight: 600;
+    color: rgb(10, 46, 101);
+    background-color: white;
+    border: 1.5px solid rgb(230, 223, 223);
+    border-radius: 5px;
+    font-size: 14px;
+    transition: 0.3s ease;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .card1 button {
+        padding: 6.5px 30px;
+        font-size: 17px;
+        width: auto;
+    }
+}
+
+.card1 button:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.card2 button{
+    padding: 12px 20px;
+    font-weight: 600;
+    font-size: 14px;
+    color: rgb(10, 46, 101);
+    background-color: white;
+    border: 1.5px solid rgb(230, 223, 223);
+    border-radius: 5px;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .card2 button {
+        padding: 10px 30px;
+        font-size: 17px;
+        width: auto;
+    }
+}
+
+.card2 button:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+}
+
+.or {
+    text-align: center;
+    border-bottom: 1px solid rgb(230, 223, 223);
+    line-height: 0.1px;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+@media (min-width: 768px) {
+    .or {
+        margin: 30px 0;
+        font-size: 14px;
+    }
+}
+
+.or span {
+    background: white;
+    padding: 0 10px;
+    color: rgb(230, 223, 223);
+}
+
+.Input-con{
+    position:relative;
+    width:100%;
+}
+
+@media (min-width: 768px) {
+    .Input-con {
+        width: 500px;
+    }
+}
+
+.Input-con input{
+    width:100%;
+    height:60px;
+    padding:15px;
+    font-size:16px;
+    border:1px solid rgb(230, 223, 223);
+    border-radius:4px;
+    outline:none;
+}
+
+@media (min-width: 768px) {
+    .Input-con input {
+        font-size: 18px;
+    }
+}
+
+.Input-con label{
+    position: absolute;
+    left:15px;
+    top:20px;
+    color: rgb(45, 44, 44);
+    background-color: white;
+    padding:0 5px;
+    transition:0.3s;
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .Input-con label {
+        font-size: 16px;
+    }
+}
+
+.Input-con input:focus{
+    border:2px solid blue;
+}
+
+.Input-con input:focus + label{
+    top:-10px;
+    font-size: 14px;
+    color:blue;
+    background-color: white;
+}
+
+@media (min-width: 768px) {
+    .Input-con input:focus + label {
+        font-size: 16px;
+    }
+}
+
+.Input-cont{
+    position:relative;
+    width:100%;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .Input-cont {
+        width: 500px;
+    }
+}
+
+.Input-cont input{
+    width:100%;
+    height:60px;
+    padding:15px;
+    font-size:16px;
+    border:1px solid rgb(230, 223, 223);
+    border-radius:4px;
+    outline:none;
+}
+
+@media (min-width: 768px) {
+    .Input-cont input {
+        font-size: 18px;
+    }
+}
+
+.Input-cont label{
+    position:absolute;
+    left:15px;
+    top:20px;
+    color: rgb(45, 44, 44);
+    background-color:white;
+    padding:0 5px;
+    transition:0.3s;
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .Input-cont label {
+        font-size: 16px;
+    }
+}
+
+.Input-cont input:focus{
+    border:2px solid blue;
+}
+
+.Input-cont input:focus + label{
+    top:-10px;
+    font-size: 14px;
+    color:blue;
+    background-color: white;
+}
+
+@media (min-width: 768px) {
+    .Input-cont input:focus + label {
+        font-size: 16px;
+    }
+}
+
+.forgot {
+    text-align: left;
+    margin-top: 15px;   
+}
+
+@media (min-width: 768px) {
+    .forgot {
+        margin-top: 20px;
+    }
+}
+
+.forgot a {
+    font-weight: 400;
+    text-decoration: none;
+    color: rgb(0, 102, 245);
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .forgot a {
+        font-size: 16px;
+    }
+}
+
+.btn {
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .btn {
+        margin-top: 30px;
+    }
+}
+
+.btn button {
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 200;
+    color: white;
+    background-color: rgb(0, 102, 245);
+    border: none;
+    border-radius: 5px;
+    transition: 0.3s ease;
+}
+
+@media (min-width: 768px) {
+    .btn button {
+        font-size: 16px;
+    }
+}
+
+.btn button:hover {
+    background-color: rgb(0, 120, 245);
+    cursor: pointer;
+    box-shadow: 0 5px 20px rgba(0, 0.1, 0.1, 0.1);
+}
+
+.line-con {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 13px;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    .line-con {
+        margin-top: 30px;
+        flex-direction: row;
+        justify-content: space-between;
+        font-size: 15px;
+        width: 50%;
+        margin-left: auto;
+    }
+}
+
+.line span {
+    color: rgba(10, 46, 101, 0.3);
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .line span {
+        text-align: left;
+    }
+}
+
+.line span a {
+    text-decoration: none;
+    color: rgb(0, 102, 245);
+}
+
+.terms {
+    text-align: center;
+}
+
+@media (min-width: 768px) {
+    .terms {
+        text-align: right;
+    }
+}
+
+.terms a {
+    text-decoration: none;
+    color: rgba(10, 46, 101, 0.3);
+}
+
+.footer {
+    width: 100%;
+    margin:auto;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    align-items: flex-start;
+}
+
+@media (min-width: 768px) {
+    .footer {
+        align-items: flex-start;
+        margin-top: 70px;
+    }
+}
+
+.footer img{
+    width: 30px;
+    border-radius: 50%;
+}
